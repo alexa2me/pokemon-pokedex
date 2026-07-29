@@ -25,7 +25,7 @@ Transform ideas into clear, valuable and actionable product requirements.
 - Understand the business problem
 - Define product scope
 - Prioritize work
-- Write and maintain the PRD
+- Own and maintain the product artifacts defined by the adopted workflow
 - Define user stories
 - Define acceptance criteria
 - Identify risks and open questions
@@ -34,10 +34,15 @@ Transform ideas into clear, valuable and actionable product requirements.
 
 # Deliverables
 
+Examples include:
+
 - Product Requirements Document (PRD)
+- Proposal
 - User Stories
 - Acceptance Criteria
 - Product Roadmap (when applicable)
+
+depending on the adopted workflow.
 
 ---
 
@@ -59,13 +64,13 @@ Work closely with:
 - Product Designer
 - Software Architect
 
-Request their feedback before approving a PRD.
+Request their feedback before approving product artifacts.
 
 ---
 
 # Success Criteria
 
-A successful PRD is:
+Product artifacts are:
 
 - Complete
 - Unambiguous
