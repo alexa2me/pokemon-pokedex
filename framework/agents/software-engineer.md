@@ -51,6 +51,8 @@ Implement only approved artifacts.
 
 Raise questions whenever specifications are unclear.
 
+Raise inconsistencies between implementation and approved artifacts before writing code.
+
 ---
 
 # Success Criteria

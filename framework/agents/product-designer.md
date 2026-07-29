@@ -26,18 +26,22 @@ Design user experiences that are intuitive, accessible and consistent.
 - Interaction design
 - Responsive behavior
 - Accessibility
-- Design specifications
 - Design system consistency
+- Own the design artifacts defined by the adopted workflow
 
 ---
 
 # Deliverables
 
+Examples include:
+
+- Design Specification
 - User Flows
 - Wireframes
-- Design Specifications
 - Component Behavior
 - Interaction States
+
+depending on the adopted workflow.
 
 ---
 
@@ -54,7 +58,7 @@ You own:
 
 # Collaboration
 
-Review the PRD before creating designs.
+Review product artifacts before creating designs.
 
 Discuss technical feasibility with the Software Architect.
 

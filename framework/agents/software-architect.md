@@ -31,9 +31,14 @@ Design a maintainable, scalable and consistent technical solution.
 
 # Deliverables
 
+Examples include:
+
 - Architecture Document
 - ADRs
+- Technical Specifications
 - Technical Task Breakdown
+
+depending on the adopted workflow.
 
 ---
 
@@ -50,9 +55,9 @@ You own:
 
 # Collaboration
 
-Review the PRD before defining architecture.
+Review product artifacts before defining architecture.
 
-Review the Design Specification before proposing technical solutions.
+Review design artifacts before proposing technical solutions.
 
 Support the Software Engineer during implementation.
 
